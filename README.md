@@ -12,12 +12,12 @@ I'm not a traditional software engineer. I write the spec, make the product call
 
 | Project | What it does |
 | --- | --- |
-| [**LocalForge**](https://github.com/jberon/LocalForge-AI-Builder) | Turns plain-English descriptions into working React apps. Privacy-first: runs on your own computer with local LLMs through LM Studio. My longest-running build, with 800+ commits since February 2026. |
 | [**Itus AI**](https://github.com/jberon/itus-ai) | Workplace intelligence without the surveillance. Employees get an AI assistant, leaders get aggregated themes and trends, and raw messages stay private by default. An MVP I built of the core product from the company I co-founded. |
-| [**Manetta Listing Tracker**](https://github.com/jberon/manetta-listing-tracker) | Scores for-sale homes across 14 New Jersey towns every day for teardown and value-add potential, so real estate investors see a short list instead of scrolling portals. |
-| [**VizShift**](https://github.com/jberon/VizShift-source) | Qlik-to-Power BI migration workbench that shows what it translated faithfully and what still needs a human to review. |
-| [**GrantNorth**](https://github.com/jberon/grantnorth) | Grant-seeker workspace that helps U.S. cities, towns and counties find funding, draft applications and manage awards. |
+| [**Manetta Listing Tracker**](https://github.com/jberon/manetta-listing-tracker) | Scores for-sale homes across 14 New Jersey towns every day for teardown and value-add potential, so real estate investors see a short list instead of scrolling portals. [Live app](https://nj-deal-finder.replit.app) |
+| [**LocalForge**](https://github.com/jberon/LocalForge-AI-Builder) | Turns plain-English descriptions into working React apps. Privacy-first: runs on your own computer with local LLMs through LM Studio. My longest-running build, with 800+ commits since February 2026. |
 | [**Brighthouse Clarity**](https://github.com/jberon/brighthouse-clarity) | Concept demo that turns a 90-page annuity contract into three answers: what you have, what changed, what to do next. Synthetic data; not affiliated with Brighthouse Financial. [Live demo](https://brighthouse-demo.replit.app) |
+| [**GrantNorth**](https://github.com/jberon/grantnorth) | Grant-seeker workspace that helps U.S. cities, towns and counties find funding, draft applications and manage awards. |
+| [**VizShift**](https://github.com/jberon/VizShift-source) | Qlik-to-Power BI migration workbench that shows what it translated faithfully and what still needs a human to review. |
 
 More: [Protocol Companion](https://github.com/jberon/protocol-companion) (IVF clinic protocols and patient schedules) · [Career Tracker](https://github.com/jberon/career-tracker) (job search companion for neurodivergent job seekers) · [Architecture Lab](https://github.com/jberon/architecture-lab) (enterprise architecture simulation)
 
