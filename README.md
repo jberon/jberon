@@ -6,7 +6,6 @@ I'm not a traditional software engineer. I write the spec, make the product call
 
 - **Now:** Analytics at OhioHealth, working on data and AI initiatives
 - **Before:** Co-founder and CEO of [Itus AI](https://github.com/jberon/itus-ai-documentation) (2023–2026), a privacy-first AI workspace for small and mid-sized businesses, featured in the *Charlotte Business Journal*
-- **Open to:** AI product roles and consulting · Charlotte, NC or remote
 
 ## Featured projects
 
