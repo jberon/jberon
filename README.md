@@ -7,23 +7,34 @@ I'm not a traditional software engineer. I write the spec, make the product call
 - **Now:** Analytics at OhioHealth, working on data and AI initiatives
 - **Before:** Co-founder and CEO of [Itus AI](https://github.com/jberon/itus-ai-documentation) (2023–2026), a privacy-first AI workspace for small and mid-sized businesses, featured in the *Charlotte Business Journal*
 
-## Featured projects
+## Projects
 
-| Project | What it does |
-| --- | --- |
-| [**Itus AI**](https://github.com/jberon/itus-ai) | Workplace intelligence without the surveillance. Employees get an AI assistant, leaders get aggregated themes and trends, and raw messages stay private by default. An MVP I built of the core product from the company I co-founded. |
-| [**Manetta Listing Tracker**](https://github.com/jberon/manetta-listing-tracker) | Scores for-sale homes across 14 New Jersey towns every day for teardown and value-add potential, so real estate investors see a short list instead of scrolling portals. [Live app](https://nj-deal-finder.replit.app) |
-| [**LocalForge**](https://github.com/jberon/LocalForge-AI-Builder) | Turns plain-English descriptions into working React apps. Privacy-first: runs on your own computer with local LLMs through LM Studio. My longest-running build, with 800+ commits since February 2026. [Live app](https://local-dev-suite.replit.app) |
-| [**Brighthouse Clarity**](https://github.com/jberon/brighthouse-clarity) | Concept demo that turns a 90-page annuity contract into three answers: what you have, what changed, what to do next. Synthetic data; not affiliated with Brighthouse Financial. [Live demo](https://brighthouse-demo.replit.app) · [Evaluation](https://github.com/jberon/brighthouse-clarity/tree/main/evals/assistant) |
-| [**GrantNorth**](https://github.com/jberon/grantnorth) | Grant-seeker workspace that helps U.S. cities, towns and counties find funding, draft applications and manage awards. [Live app](https://grant-north.replit.app) |
-| [**VizShift**](https://github.com/jberon/VizShift-source) | Qlik-to-Power BI migration workbench that shows what it translated faithfully and what still needs a human to review. [Live site](https://qlik-power-bi-bridge.replit.app) |
+Ten products, grouped by what they prove. Every one has public source code, and most have a live demo.
 
-### More projects
+### Built for regulated industries
 
-- [**Protocol Companion**](https://github.com/jberon/protocol-companion): IVF clinic protocols, patient schedules and communication. [Live app](https://protocol-companion.replit.app)
+*For audits, privacy rules and people who must check the answer.*
+
+- [**VizShift**](https://github.com/jberon/VizShift-source): a Qlik-to-Power BI migration workbench that shows what it translated faithfully and what still needs a human to review. [Live site](https://qlik-power-bi-bridge.replit.app)
+- [**Brighthouse Clarity**](https://github.com/jberon/brighthouse-clarity): a concept demo that turns a 90-page annuity contract into three answers: what you have, what changed, what to do next. Synthetic data; not affiliated with Brighthouse Financial. [Live demo](https://brighthouse-demo.replit.app) · [Evaluation](https://github.com/jberon/brighthouse-clarity/tree/main/evals/assistant)
+- [**Protocol Companion**](https://github.com/jberon/protocol-companion): IVF clinic protocols, patient schedules and communication, with separate patient, nurse and admin views. [Live app](https://protocol-companion.replit.app)
+
+### Zero-to-one products
+
+*An idea taken to a working product, fast.*
+
+- [**Itus AI**](https://github.com/jberon/itus-ai): workplace intelligence without the surveillance. Employees get an AI assistant, leaders get aggregated themes and trends, and raw messages stay private by default. An MVP I built of the core product from the company I co-founded.
+- [**GrantNorth**](https://github.com/jberon/grantnorth): a grant-seeker workspace that helps U.S. cities, towns and counties find funding, draft applications and manage awards. [Live app](https://grant-north.replit.app)
+- [**Career Tracker**](https://github.com/jberon/career-tracker): a calm job-search companion for neurodivergent job seekers, with one clear next step at a time. [Live app](https://career-assist.replit.app)
+- [**LocalForge**](https://github.com/jberon/LocalForge-AI-Builder): turns plain-English descriptions into working React apps. Privacy-first: it runs on your own computer with local LLMs through LM Studio. My longest-running build, with 850+ commits since February 2026. [Live app](https://local-dev-suite.replit.app)
+
+### Decision tools
+
+*Software that helps one person make one hard call well.*
+
+- [**Manetta Listing Tracker**](https://github.com/jberon/manetta-listing-tracker): scores for-sale homes across 14 New Jersey towns every day for teardown and value-add potential, so real estate investors see a short list instead of scrolling portals. [Live app](https://nj-deal-finder.replit.app)
 - [**StockSense AI**](https://github.com/jberon/stocksense): portfolio analysis and stock research in plain English. [Live app](https://stock-insight-engine.replit.app)
-- [**Career Tracker**](https://github.com/jberon/career-tracker): a calm job search companion for neurodivergent job seekers. [Live app](https://career-assist.replit.app)
-- [**Architecture Lab**](https://github.com/jberon/architecture-lab): a guided simulation of enterprise integration decisions. [Live app](https://architecture-lab.replit.app)
+- [**Architecture Lab**](https://github.com/jberon/architecture-lab): a guided simulation of enterprise integration decisions: retries, duplicate prevention, and what becomes a shared standard. [Live app](https://architecture-lab.replit.app)
 
 ## How I build
 
