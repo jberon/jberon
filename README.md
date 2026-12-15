@@ -6,6 +6,7 @@ I'm not a traditional software engineer. I write the spec, make the product call
 
 - **Now:** Analytics at OhioHealth, working on data and AI initiatives
 - **Before:** Co-founder and CEO of [Itus AI](https://github.com/jberon/itus-ai-documentation) (2023–2026), a privacy-first AI workspace for small and mid-sized businesses, featured in the *Charlotte Business Journal*
+- **Earlier:** Business intelligence lead at SmileMD (2021–2023), a pediatric dental anesthesia provider. Built its BI practice from scratch, which found $1.3M in missed billable claims, and helped build the provider and practice apps that cut requests from physicians by 81% and from dental practices by 96%
 
 ## Projects
 
