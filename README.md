@@ -39,9 +39,10 @@ Ten products, grouped by what they prove. Every one has public source code, and 
 
 ## Open source
 
-Contributions to open-source AI tooling. Each entry says what changed and where it stands. Like my projects, they are built with AI coding agents, and each pull request says so.
+I give some of my own time to open-source projects that make AI safer or help the public. I pick a problem worth fixing, have AI coding agents write the fix, and review every change before it goes out. Each pull request says so.
 
-- [**Arize AI: coding-harness-tracing**](https://github.com/Arize-ai/coding-harness-tracing): Arize's tool for tracing AI coding sessions restarted its turn numbering at "Turn 1" whenever a Claude Code session was resumed, so one session could show several first turns. My pull request continues the count across a resume and adds four tests. [Pull request #217](https://github.com/Arize-ai/coding-harness-tracing/pull/217), for [issue #174](https://github.com/Arize-ai/coding-harness-tracing/issues/174). **Status:** open, awaiting maintainer review.
+- [**Free Law Project: X-Ray**](https://github.com/freelawproject/x-ray): Free Law Project is a nonprofit that makes court records free for anyone to read. X-Ray is its tool for catching blacked-out text in court papers that can still be read. More people now use AI to read court filings, and in 2026 someone was caught hiding instructions for those AI tools inside their own filings (this is called prompt injection). I offered to add a check that finds hidden text like that, and asked the team how they want it to work. [Issue #227](https://github.com/freelawproject/x-ray/issues/227). **Status:** waiting on their reply; no pull request yet.
+- [**Arize AI: coding-harness-tracing**](https://github.com/Arize-ai/coding-harness-tracing): this tool keeps a step-by-step record of what an AI coding assistant did, so people can check its work. When someone picked a session back up later, the record started counting again from step 1, so it stopped matching what really happened. My pull request keeps the count going and adds tests so it stays fixed. [Pull request #217](https://github.com/Arize-ai/coding-harness-tracing/pull/217), for [issue #174](https://github.com/Arize-ai/coding-harness-tracing/issues/174). **Status:** open, waiting for Arize to review it.
 
 ## How I build
 
