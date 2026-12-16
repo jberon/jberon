@@ -37,6 +37,12 @@ Ten products, grouped by what they prove. Every one has public source code, and 
 - [**StockSense AI**](https://github.com/jberon/stocksense): portfolio analysis and stock research in plain English. [Live app](https://stock-insight-engine.replit.app)
 - [**Architecture Lab**](https://github.com/jberon/architecture-lab): a guided simulation of enterprise integration decisions: retries, duplicate prevention, and what becomes a shared standard. [Live app](https://architecture-lab.replit.app)
 
+## Open source
+
+Contributions to open-source AI tooling. Each entry says what changed and where it stands. Like my projects, they are built with AI coding agents, and each pull request says so.
+
+- [**Arize AI: coding-harness-tracing**](https://github.com/Arize-ai/coding-harness-tracing): Arize's tool for tracing AI coding sessions restarted its turn numbering at "Turn 1" whenever a Claude Code session was resumed, so one session could show several first turns. My pull request continues the count across a resume and adds four tests. [Pull request #217](https://github.com/Arize-ai/coding-harness-tracing/pull/217), for [issue #174](https://github.com/Arize-ai/coding-harness-tracing/issues/174). **Status:** open, awaiting maintainer review.
+
 ## How I build
 
 - **Start with the decision.** Every project begins with who uses it and what they need to decide, then works back to the data.
