@@ -16,7 +16,7 @@ Ten products, grouped by what they prove. Every one has public source code, and 
 
 *For audits, privacy rules and people who must check the answer.*
 
-- [**VizShift**](https://github.com/jberon/VizShift-source): a Qlik-to-Power BI migration workbench that shows what it translated faithfully and what still needs a human to review. [Live site](https://qlik-power-bi-bridge.replit.app)
+- [**VizShift**](https://getvizshift.com): a Qlik-to-Power BI migration workbench that shows what it translated faithfully and what still needs a human to review.
 - [**Brighthouse Clarity**](https://github.com/jberon/brighthouse-clarity): a concept demo that turns a 90-page annuity contract into three answers: what you have, what changed, what to do next. Synthetic data; not affiliated with Brighthouse Financial. [Live demo](https://brighthouse-demo.replit.app) · [Evaluation](https://github.com/jberon/brighthouse-clarity/tree/main/evals/assistant)
 - [**Protocol Companion**](https://github.com/jberon/protocol-companion): IVF clinic protocols, patient schedules and communication, with separate patient, nurse and admin views. [Live app](https://protocol-companion.replit.app)
 
