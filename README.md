@@ -41,7 +41,7 @@ Ten products, grouped by what they prove. Every one has public source code, and 
 
 I give some of my own time to open-source projects that make AI safer or help the public. I pick a problem worth fixing, have AI coding agents write the fix, and review every change before it goes out. Each pull request says so.
 
-**[See all my open-source work →](https://www.joshuaberon.com/open-source/)** What each project does, what I did, why it matters, and where it stands.
+**[See all my open-source work](https://www.joshuaberon.com/open-source/)** What each project does, what I did, why it matters, and where it stands.
 
 ## How I build
 
