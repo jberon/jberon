@@ -8,6 +8,12 @@ I'm not a traditional software engineer. I write the spec, make the product call
 - **Before:** Co-founder and CEO of [Itus AI](https://github.com/jberon/itus-ai-documentation) (2023–2026), a privacy-first AI workspace for small and mid-sized businesses, featured in the [*Charlotte Business Journal*](https://www.bizjournals.com/charlotte/inno/stories/profiles/2024/12/13/itus-ai-launches-transform-business-operations.html) and used in an experiment published in the [*Harvard Journal of Sports and Entertainment Law*](https://journals.law.harvard.edu/jsel/wp-content/uploads/sites/78/2025/02/Volume-16-Issue-1-Max-Oppenheimer.pdf)
 - **Earlier:** Business intelligence lead at SmileMD (2021–2023), a pediatric dental anesthesia provider. Built its BI practice from scratch, which found $1.3M in missed billable claims, and helped build the provider and practice apps that cut requests from physicians by 81% and from dental practices by 96%
 
+## CMT2E Evidence
+
+**[A free, open dataset](https://jberon.github.io/cmt2e-evidence/) of published research on CMT type 2E, a rare inherited nerve disease with no cure yet.** It brings together 178 published cases of people with changes in the NEFL gene, from 50 papers, so researchers don't have to piece them together paper by paper.
+
+AI did the reading, and every person is tied to the paper's own words. [Source and data](https://github.com/jberon/cmt2e-evidence)
+
 ## Projects
 
 Ten products, grouped by what they prove. Every one has public source code, and most have a live demo.
@@ -39,7 +45,7 @@ Ten products, grouped by what they prove. Every one has public source code, and 
 
 ## Open source
 
-I give some of my own time to open-source projects that make AI safer or help the public. I pick a problem worth fixing, have AI coding agents write the fix, and review every change before it goes out. Each pull request says so.
+I give some of my own time to open-source projects that make AI safer or help the public. I pick a problem worth fixing, have AI coding agents write the fix, and review every change before it goes out.
 
 **[See all my open-source work](https://www.joshuaberon.com/open-source/)** What each project does, what I did, why it matters, and where it stands.
 
