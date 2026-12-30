@@ -45,7 +45,7 @@ Ten products, grouped by what they prove. Every one has public source code, and 
 
 ## Open source
 
-I give some of my own time to open-source projects that make AI safer or help the public. I pick a problem worth fixing, have AI coding agents write the fix, and review every change before it goes out.
+I give some of my own time to open-source projects that make AI safer or help the public. I pick a problem worth fixing, have AI coding agents write and test the fix, and take responsibility for what goes out.
 
 **[See all my open-source work](https://www.joshuaberon.com/open-source/)** What each project does, what I did, why it matters, and where it stands.
 
