@@ -10,7 +10,7 @@ I'm not a traditional software engineer. I write the spec, make the product call
 
 ## CMT2E Evidence
 
-**[A free, open dataset](https://jberon.github.io/cmt2e-evidence/) of published research on CMT type 2E, a rare inherited nerve disease with no cure yet.** It brings together 178 published cases of people with changes in the NEFL gene, from 50 papers, so researchers don't have to piece them together paper by paper.
+**[A free, open dataset](https://jberon.github.io/cmt2e-evidence/) of published research on CMT type 2E, a rare inherited nerve disease with no cure yet.** It brings together 175 published cases of people with changes in the NEFL gene, from 50 papers, so researchers don't have to piece them together paper by paper.
 
 AI did the reading, and every person is tied to the paper's own words. [Source and data](https://github.com/jberon/cmt2e-evidence)
 
